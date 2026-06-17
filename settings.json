@@ -1,0 +1,21 @@
+{
+  "python.formatting.provider": "black",
+  "python.formatting.blackArgs": [
+    "--line-length",
+    "88"
+  ],
+  "python.sortImports.args": [
+    "--profile",
+    "black"
+  ],
+  "editor.formatOnSave": true,
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.python",
+    "editor.formatOnSave": true
+  },
+  "python.linting.enabled": true,
+  "python.linting.pylintEnabled": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "python.formatting.blackPath": "${workspaceFolder}/venv/Scripts/black.exe",
+  "python.formatting.isortPath": "${workspaceFolder}/venv/Scripts/isort.exe"
+}
